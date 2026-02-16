@@ -1,0 +1,7 @@
+{
+  "name": "Ra3i - Livestock Management System",
+  "description": "A modern digital livestock management dashboard for Mauritania, featuring Zakat tracking, financial analytics, and smart health alerts for herds.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
