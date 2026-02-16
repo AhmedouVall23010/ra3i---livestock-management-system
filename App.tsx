@@ -22,7 +22,7 @@ const App: React.FC = () => {
   };
 
   return (
-    <div className="flex min-h-screen bg-slate-950 text-slate-200 font-['Cairo']" dir="rtl">
+    <div className="flex min-h-screen bg-slate-950 text-slate-200 font-cairo" dir="rtl">
       <Sidebar activeTab={activeTab} setActiveTab={setActiveTab} />
 
       <main className="flex-1 mr-64">
